@@ -3,25 +3,27 @@ Self Introduction
 ========================================================================================================================
 
 Yeah, Thanks for the opportunity to introduce myself.
-My name is K.Mahidhar. I have 4 years of experience as a Devops engineer 
-I started my carrer with infosys there i worked for several domains projects ( molina health care , truist, hcsc)
+My self Iam K.Mahidhar. I have 4 years of experience as a Devops engineer 
+I started my carrer with infosys there i worked for several projects ( molina health care , truist, hcsc)
 
-i have hands on experience with azure cloud, azure devops, docker,kubernetes,terraform
-In Azure, I have worked with services like governence, compute, networking, azure devops, containers, security ,app services ,infrastructure automation, monitoring, storage.
+i have hands on experience with azure cloud, CICD-Automation, docker,kubernetes,terraform
 
-In the DevOps side, I have hands-on experience with git, branching strategies, pr polices to secure the source code.
+In Azure, I have worked with Compute, networking, Container and storage services
+like governence, compute, networking, azure devops, containers, security ,app services ,infrastructure automation, monitoring, storage.
 
-Coming to Azure DevOps, 
-I implementing end to end CI/CD pipelines for java, dotnet, python applications which consist build, testing and deploying in dev, qa,uat, stg and production environments.
-And also I worked on converting classic pipelines into YAML-based pipelines to improve deployment speed.
+In Azure DevOps I have hands-on experience with git, branching strategies, pr polices to secure the source code.
+and also 
+
+based on client requirements provisioned infrastructure on cloud by using terraform files
+like vm,vnet,subnets, app servies, acr and aks,storage accounts.
+
+I have implemented end to end CI/CD pipeline creation which consist build, testing and deploying in dev, qa,uat, stg and production environments.
+And also I converted classic pipelines into YAML-based pipelines to improve deployment speed.
 And I worked for containerization applications where migrated from app services to container deployments 
 We use docker for image building and pushing to acr and scanned by trivy and aqua to find image scanning security and deploy these images to aks and supported for production deployments 
 
 Coming to the DevSecOps side, I have worked with SonarQube for static code analysis 
 For Docker Images we used Aqua and Trivy for image scanning. 
-
-I have also worked with terraform for provisioning infrastructure on cloud based on client requirements
-like vm,vnet,subnets, app servies, acr and aks,storage accounts.
 
 Apart from development and automation activities,
 I have experience handling production deployments failures, incidents, troubleshooting the CICD pipelines, 
@@ -44,9 +46,9 @@ Recently i worked for one of the critical applciation called QNXT
 where users can login to check the insurance policy, claims , payments and other details 
 
 Once the developer is ready with code then push the code to repos to feature branch
-i have implemented end to end CICD pipeline creation by using azure pipelines
+need to secure the code by following branching polices and pr polices for develop and main branch to avoid issues and then
 
-For 2 tier application applications
+i have implemented end to end CICD pipeline creation by using azure pipelines
 CI consists multiple stages like trigger,code checkout,build, unit-testing, building,integrating sonar and publishing the artifacts.
 CD- by taking the build artifacts and deploying in lower environments and production environments with secure Service connections
 
